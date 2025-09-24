@@ -1,0 +1,11 @@
+ProjetoController.class
+Main.class
+ProjetoService.class
+TarefaRepository.class
+Tarefa.class
+TarefaController.class
+UsuarioRepository.class
+TarefaService.class
+Usuario.class
+Projeto.class
+ProjetoRepository.class
